@@ -63,10 +63,12 @@ both apps.
   or Downloads, and saves a copy for the computer there
 - Syncs with your own Nextcloud while the app runs and merges changes made
   on both sides, the way KeePassXC does, or merges a copy by hand
+- Moves accounts from Android: scans Google Authenticator's export codes
+  or imports an Aegis backup, encrypted or plain; you choose the accounts
+  before anything is written
 
 It does not support counter-based codes (HOTP) and does not show codes on
-the cover or the lock screen. Importing accounts from Aegis and Google
-Authenticator is planned after the first release.
+the cover or the lock screen.
 
 ## Security
 
@@ -79,9 +81,9 @@ vulnerabilities privately as described in
 
 ## Status and install
 
-SailToken 0.5.0 is written for Sailfish OS 5.2 and tested on the Jolla
-Phone. It is not in the Jolla Store (Harbour) yet; the submission is under
-way. Until then, you can build the RPM yourself as described in the
+SailToken 0.6.0 is written for Sailfish OS 5.2 and tested on the Jolla
+Phone. It is available in the Jolla Store (Harbour). You can also build
+the RPM yourself as described in the
 [README](https://github.com/tordenskjoldsw/harbour-sailtoken#building).
 The [plan](https://github.com/tordenskjoldsw/harbour-sailtoken/blob/main/PLAN.md)
 lists every phase and the decisions behind them.
