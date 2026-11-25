@@ -68,8 +68,8 @@ vulnerabilities privately as described in
 ## Status and install
 
 SailVault is written for Sailfish OS 5.2 and tested on the Jolla Phone. It
-is submitted to the Jolla Store (Harbour) and waits for review. Until it is
-available there, you can build the RPM yourself as described in the
+is available in the Jolla Store (Harbour). You can also build the RPM
+yourself as described in the
 [README](https://github.com/tordenskjoldsw/harbour-sailvault#building).
 
 ## Contributing
