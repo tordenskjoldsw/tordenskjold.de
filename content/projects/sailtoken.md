@@ -6,6 +6,7 @@ order: 3
 tags: [Rust, C++, Qt, QML]
 license: MIT
 repository: https://github.com/tordenskjoldsw/harbour-sailtoken
+download: https://github.com/tordenskjoldsw/harbour-sailtoken/releases/latest
 icon: img/projects/sailtoken/icon.svg
 cover:
   path: img/projects/sailtoken/cover.png
@@ -81,9 +82,11 @@ vulnerabilities privately as described in
 
 ## Status and install
 
-SailToken 0.6.0 is written for Sailfish OS 5.2 and tested on the Jolla
-Phone. It is available in the Jolla Store (Harbour). You can also build
-the RPM yourself as described in the
+SailToken is written for Sailfish OS 5.2 and tested on the Jolla Phone. It
+is available in the Jolla Store (Harbour). New versions appear on
+[GitHub](https://github.com/tordenskjoldsw/harbour-sailtoken/releases/latest)
+first, as the store review takes a while. You can also build the RPM
+yourself as described in the
 [README](https://github.com/tordenskjoldsw/harbour-sailtoken#building).
 The [plan](https://github.com/tordenskjoldsw/harbour-sailtoken/blob/main/PLAN.md)
 lists every phase and the decisions behind them.

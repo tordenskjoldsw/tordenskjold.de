@@ -80,8 +80,8 @@ described in
 
 ## Status and install
 
-SailTune 0.5.2 is written for Sailfish OS 5.2 and tested on the Jolla
-Phone. It is not in the Jolla Store (Harbour) yet; the submission is under
+SailTune is written for Sailfish OS 5.2 and tested on the Jolla Phone. It
+is not in the Jolla Store (Harbour) yet; the submission is under
 way. Until then, you can build the RPM yourself as described in the
 [README](https://github.com/tordenskjoldsw/harbour-sailtune#building).
 The [plan](https://github.com/tordenskjoldsw/harbour-sailtune/blob/main/PLAN.md)

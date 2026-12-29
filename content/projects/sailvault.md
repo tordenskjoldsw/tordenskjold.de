@@ -6,6 +6,7 @@ order: 1
 tags: [Rust, C++, Qt, QML]
 license: MIT
 repository: https://github.com/tordenskjoldsw/harbour-sailvault
+download: https://github.com/tordenskjoldsw/harbour-sailvault/releases/latest
 icon: img/projects/sailvault/icon.svg
 cover:
   path: img/projects/sailvault/cover.png
@@ -68,7 +69,9 @@ vulnerabilities privately as described in
 ## Status and install
 
 SailVault is written for Sailfish OS 5.2 and tested on the Jolla Phone. It
-is available in the Jolla Store (Harbour). You can also build the RPM
+is available in the Jolla Store (Harbour). New versions appear on
+[GitHub](https://github.com/tordenskjoldsw/harbour-sailvault/releases/latest)
+first, as the store review takes a while. You can also build the RPM
 yourself as described in the
 [README](https://github.com/tordenskjoldsw/harbour-sailvault#building).
 
