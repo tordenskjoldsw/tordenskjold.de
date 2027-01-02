@@ -42,6 +42,11 @@ an app that runs sandboxed.
 
 - Opens KDBX 4.0 and 4.1 databases with a master password, a key file or
   both
+- Opens databases that KeePassXC protected with a YubiKey
+  (challenge-response), with the key held to the phone over NFC; every save
+  needs the key too, as in KeePassXC
+- Reopens a locked database with a PIN, if you turn that on: one try, for 1
+  to 12 hours after the master password
 - Creates, edits, moves and deletes entries and groups, with entry history
   and a recycle bin as in KeePassXC
 - Adds older KDBX 3.1 databases by storing them as KDBX 4 with Argon2id;
@@ -49,27 +54,33 @@ an app that runs sandboxed.
 - Syncs with your own Nextcloud and merges changes made on both sides, the
   way KeePassXC does
 - Imports Bitwarden and Vaultwarden JSON exports
+- Adds databases and key files from a memory card
+- Rates passwords with the same estimator as KeePassXC and lists the weak
+  ones in a report
 - Clears the clipboard after 30 seconds and locks after five minutes
   without use
 
 It deliberately does not generate TOTP codes, unlock with the fingerprint
 reader or autofill. The
 [README](https://github.com/tordenskjoldsw/harbour-sailvault#what-sailvault-does-not-do)
-explains why.
+explains why. Adding a YubiKey to a database or removing it is done in
+KeePassXC.
 
 ## Security
 
 SailVault connects to nothing but your own Nextcloud, and only once you
 set up sync. It never writes decrypted data to disk. The
 [threat model](https://github.com/tordenskjoldsw/harbour-sailvault/blob/main/docs/threat-model.md)
-describes what it protects against and where its limits are. Please report
+describes what it protects against and where its limits are, also those of
+the PIN and the YubiKey. Please report
 vulnerabilities privately as described in
 [SECURITY.md](https://github.com/tordenskjoldsw/harbour-sailvault/blob/main/SECURITY.md).
 
 ## Status and install
 
 SailVault is written for Sailfish OS 5.2 and tested on the Jolla Phone. It
-is available in the Jolla Store (Harbour). New versions appear on
+is available in the Jolla Store (Harbour). The YubiKey support is tested
+with a YubiKey 5C NFC only. New versions appear on
 [GitHub](https://github.com/tordenskjoldsw/harbour-sailvault/releases/latest)
 first, as the store review takes a while. You can also build the RPM
 yourself as described in the
